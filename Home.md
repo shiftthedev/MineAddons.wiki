@@ -29,7 +29,8 @@ Place the powder next to a water block.
 All oredict leaves and saplings should work.
 
 ### Lava Sponge
-coming soon
+![](http://i65.tinypic.com/71tg29.png)
+![](http://i68.tinypic.com/f27961.png)
 
 ### Rainbow in a Bottle
 No crafting recipe.  
