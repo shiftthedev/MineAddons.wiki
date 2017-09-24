@@ -1,0 +1,30 @@
+### Concrete
+Blocks from 1.11+
+
+### Terracotta
+Blocks from 1.11+
+
+### Butt Booster
+A rocket that boosts you while flying with an Elytra equiped in a similar way that Fireworks do in 1.11+
+
+### Cellulose
+Custom item used to crafting Lava Sponge
+
+### Lava Sponge
+Similar to vanilla sponge but used to remove lava instead
+
+### Rainbow in a Bottle
+Custom item used to create Sacred Water
+
+### Wither Dust
+Custom item used to create Cursed Water
+
+### Sacred Water
+Gives the player regen while in it.
+It also converts some entities in another.
+(See here for full list)
+
+### Cursed Water
+Gives the player wither while in it.
+It also converts some entities in another.
+(See here for full list)
