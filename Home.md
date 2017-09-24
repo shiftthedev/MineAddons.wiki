@@ -27,13 +27,16 @@ coming soon
 coming soon
 
 ### Rainbow in a Bottle
-coming soon
+No crafting recipe.
+Drops from Guardians when killed by player.
 
 ### Wither Dust
-coming soon
+No crafting recipe.
+Drops from Wither Skeletons when killed by player.
 
 ### Sacred Water
-coming soon
+No crafting recipe.
+Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki/_new#rainbow-in-a-bottle) into a water source.
 
 ### Cursed Water
-coming soon
+Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki/_new#wither-dust) into a water source.
