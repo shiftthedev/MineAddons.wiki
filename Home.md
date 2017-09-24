@@ -19,10 +19,10 @@ Concrete Block
 Place the powder next to a water block.
 
 ### Terracotta
-coming soon
+![](http://i66.tinypic.com/2w3rr14.gif)
 
 ### Butt Booster
-coming soon
+![](http://i64.tinypic.com/aktpwz.gif)
 
 ### Cellulose
 coming soon
