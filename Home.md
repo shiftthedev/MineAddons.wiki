@@ -12,7 +12,7 @@
 * [Cursed Water](https://github.com/iamshift/MineAddons/wiki#cursed-water)
 
 ### Concrete
-coming soon  
+![](http://i63.tinypic.com/24l398w.gif)
 
 ### Terracotta
 coming soon
