@@ -12,7 +12,11 @@
 * [Cursed Water](https://github.com/iamshift/MineAddons/wiki#cursed-water)
 
 ### Concrete
-![](http://i63.tinypic.com/24l398w.gif)
+Concrete Powder  
+![](http://i63.tinypic.com/24l398w.gif)  
+  
+Concrete Block  
+Place the powder next to a water block.
 
 ### Terracotta
 coming soon
