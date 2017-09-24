@@ -1,0 +1,11 @@
+# 1.0
+- Added Concrete Powder
+- Added Concrete Block
+- Added Terracote Block
+- Added Butt Booster (a.k.a. boosting firework)
+- Added Cellulose
+- Added Lava Sponge
+- Added Rainbow in a Bottle
+- Added Wither Dust
+- Added Sacred Water
+- Added Cursed Water
