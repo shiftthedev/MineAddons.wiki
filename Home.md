@@ -25,7 +25,8 @@ Place the powder next to a water block.
 ![](http://i64.tinypic.com/aktpwz.gif)
 
 ### Cellulose
-coming soon
+![](http://i66.tinypic.com/1o0utv.gif)  
+All oredict leaves and saplings should work.
 
 ### Lava Sponge
 coming soon
