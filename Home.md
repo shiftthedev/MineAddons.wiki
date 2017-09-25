@@ -22,10 +22,12 @@ Custom item used to create Cursed Water
 
 ### Sacred Water
 Gives the player regen while in it.  
+It converts all water around it into itself.  
 It also converts some entities in another.
 ([See here for full list](https://github.com/iamshift/MineAddons/wiki/Sacred---Cursed-Water-Conversion-List))
 
 ### Cursed Water
 Gives the player wither while in it.  
+It converts all water around it into itself.  
 It also converts some entities in another.
 ([See here for full list](https://github.com/iamshift/MineAddons/wiki/Sacred---Cursed-Water-Conversion-List))
