@@ -38,6 +38,9 @@ A bigger and slower version of a Creeper that doesn't die when it explodes.
 ### Peace Creeper
 It's a tamable small Creeper.
 
+### Iron Nugget
+Item from 1.11+
+
 ### Observer
 Observer block from 1.11+
 
