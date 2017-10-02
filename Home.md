@@ -31,3 +31,15 @@ Gives the player wither while in it.
 It converts all water around it into itself.  
 It also converts some entities in another.
 ([See here for full list](https://github.com/iamshift/MineAddons/wiki/Sacred---Cursed-Water-Conversion-List))
+
+### True Creeper
+A bigger and slower version of a Creeper that doesn't die when it explodes.
+
+### Peace Creeper
+It's a tamable small Creeper.
+
+### Observer
+Observer block from 1.11+
+
+### Super Name Tag
+A name tag that sets the entity name an makes it always visible.
