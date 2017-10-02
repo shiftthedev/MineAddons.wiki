@@ -10,6 +10,10 @@
 * [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust)
 * [Sacred Water](https://github.com/iamshift/MineAddons/wiki#sacred-water)
 * [Cursed Water](https://github.com/iamshift/MineAddons/wiki#cursed-water)
+* [Peace Creeper](https://github.com/iamshift/MineAddons/wiki#peace-creeper)
+* [Iron Nugget](https://github.com/iamshift/MineAddons/wiki#iron-nugget)
+* [Observer](https://github.com/iamshift/MineAddons/wiki#observer)
+* [Super Name Tag](https://github.com/iamshift/MineAddons/wiki#super-name-tag)
 
 ### Concrete
 Concrete Powder  
@@ -47,3 +51,16 @@ Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddo
 ### Cursed Water
 No crafting recipe.  
 Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust) into a water source.
+
+### Peace Creeper
+Created by throwing a True Creeper into Sacred Water.  
+It can be tamed with Gunpowder.
+
+### Iron Nugget
+![](http://i64.tinypic.com/91kndv.png)
+
+### Observer
+![](http://i66.tinypic.com/bevbrc.png)
+
+### Super Name Tag
+![](http://i68.tinypic.com/1zbq4o0.png)
