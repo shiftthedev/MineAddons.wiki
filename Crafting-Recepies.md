@@ -1,19 +1,19 @@
 # MineAddons Crafting Guide!  
 
 ## Contents
-* [Concrete](https://github.com/iamshift/MineAddons/wiki#concrete)
-* [Terracotta](https://github.com/iamshift/MineAddons/wiki#terracotta)
-* [Butt Booster](https://github.com/iamshift/MineAddons/wiki#butt-booster)
-* [Cellulose](https://github.com/iamshift/MineAddons/wiki#cellulose)
-* [Lava Sponge](https://github.com/iamshift/MineAddons/wiki#lava-sponge)
-* [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki#rainbow-in-a-bottle)
-* [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust)
-* [Sacred Water](https://github.com/iamshift/MineAddons/wiki#sacred-water)
-* [Cursed Water](https://github.com/iamshift/MineAddons/wiki#cursed-water)
-* [Peace Creeper](https://github.com/iamshift/MineAddons/wiki#peace-creeper)
-* [Iron Nugget](https://github.com/iamshift/MineAddons/wiki#iron-nugget)
-* [Observer](https://github.com/iamshift/MineAddons/wiki#observer)
-* [Super Name Tag](https://github.com/iamshift/MineAddons/wiki#super-name-tag)
+* [Concrete](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#concrete)
+* [Terracotta](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#terracotta)
+* [Butt Booster](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#butt-booster)
+* [Cellulose](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#cellulose)
+* [Lava Sponge](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#lava-sponge)
+* [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#rainbow-in-a-bottle)
+* [Wither Dust](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#wither-dust)
+* [Sacred Water](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#sacred-water)
+* [Cursed Water](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#cursed-water)
+* [Peace Creeper](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#peace-creeper)
+* [Iron Nugget](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#iron-nugget)
+* [Observer](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#observer)
+* [Super Name Tag](https://github.com/iamshift/MineAddons/wiki/Crafting-Recepies#super-name-tag)
 
 ### Concrete
 Concrete Powder  
