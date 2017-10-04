@@ -46,12 +46,12 @@ Drops from Wither Skeletons when killed by player.
 
 ### Sacred Water
 No crafting recipe.  
-Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki#rainbow-in-a-bottle) into a water source.
+Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki#rainbow-in-a-bottle) into a water source.  
 (PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
 
 ### Cursed Water
 No crafting recipe.  
-Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust) into a water source.
+Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust) into a water source.  
 (PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
 
 ### Peace Creeper
