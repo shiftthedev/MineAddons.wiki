@@ -46,3 +46,4 @@ A name tag that sets the entity name an makes it always visible.
 
 ### Colorable Torch
 A torch that you can change the color of the stick.
+![](http://i65.tinypic.com/2e308rr.gif)
