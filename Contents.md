@@ -1,4 +1,4 @@
-****Vanilla
+**Vanilla**
 * [Concrete Powder](https://github.com/iamshift/MineAddons/wiki/Vanilla#concrete-powder)
 * [Concrete Block](https://github.com/iamshift/MineAddons/wiki/Vanilla#concrete-block)
 * [Terracotta](https://github.com/iamshift/MineAddons/wiki/Vanilla#terracotta)
@@ -7,7 +7,7 @@
 * [Observer](https://github.com/iamshift/MineAddons/wiki/Vanilla#observer)
 * [Weather Cycle Gamerule](https://github.com/iamshift/MineAddons/wiki/Vanilla#weather-cycle-gamerule)
   
-****Custom
+**Custom**
 * [Cellulose](https://github.com/iamshift/MineAddons/wiki/Custom#cellulose)
 * [Lava Sponge](https://github.com/iamshift/MineAddons/wiki/Custom#lava-sponge)
 * [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki/Custom#rainbow-in-a-bottle)
@@ -19,7 +19,7 @@
 * [Super Name Tag](https://github.com/iamshift/MineAddons/wiki/Custom#super-name-tag)
 * [Colorable Torch](https://github.com/iamshift/MineAddons/wiki/Custom#colorable-torch)
 
-****End Expansion
+**End Expansion**
 * [Ender Carp](https://github.com/iamshift/MineAddons/wiki/End-Expansion#ender-carp)
 * [Ancient Carp](https://github.com/iamshift/MineAddons/wiki/End-Expansion#ancient-carp)
 * [Ancient Essence](https://github.com/iamshift/MineAddons/wiki/End-Expansion#ancient-essence)
