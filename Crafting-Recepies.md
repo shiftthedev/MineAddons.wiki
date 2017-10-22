@@ -36,28 +36,6 @@ All oredict leaves and saplings should work.
 ![](http://i65.tinypic.com/71tg29.png)
 ![](http://i68.tinypic.com/f27961.png)
 
-### Rainbow in a Bottle
-No crafting recipe.  
-Drops from Guardians when killed by player.
-
-### Wither Dust
-No crafting recipe.  
-Drops from Wither Skeletons when killed by player.
-
-### Sacred Water
-No crafting recipe.  
-Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki#rainbow-in-a-bottle) into a water source.  
-(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
-
-### Cursed Water
-No crafting recipe.  
-Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust) into a water source.  
-(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
-
-### Peace Creeper
-Created by throwing a True Creeper into Sacred Water.  
-It can be tamed with Gunpowder.
-
 ### Iron Nugget
 ![](http://i64.tinypic.com/91kndv.png)
 
@@ -66,3 +44,30 @@ It can be tamed with Gunpowder.
 
 ### Super Name Tag
 ![](http://i68.tinypic.com/1zbq4o0.png)
+
+### Rainbow in a Bottle
+Drops from Guardians when killed by player.
+
+### Wither Dust
+Drops from Wither Skeletons when killed by player.
+
+### Sacred Water
+Created by throwing a [Rainbow in a Bottle](https://github.com/iamshift/MineAddons/wiki#rainbow-in-a-bottle) into a water source.  
+(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
+
+### Cursed Water
+Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki#wither-dust) into a water source.  
+(PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
+
+### Peace Creeper
+Created by throwing a True Creeper into Sacred Water.  
+It can be tamed with Gunpowder.
+
+### Brainless Shulker
+Spawned using a Brainless Shulker Egg
+
+### Brainless Shulker Egg
+Created by right clicking in a Shulker with an Ancient Essence (or dropped by Shulkers if Ancient Carps are disabled in config).
+
+### Ancient Essence
+Drops from Ancient Carps
