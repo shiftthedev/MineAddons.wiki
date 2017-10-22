@@ -33,7 +33,8 @@ Created by throwing a [Wither Dust](https://github.com/iamshift/MineAddons/wiki/
 (PS: for safety reasons Ocean and Deep Ocean Biomes can't be converted)
 
 ### True Creeper
-A bigger and slower version of a Creeper that doesn't die when it explodes.
+A bigger and slower version of a Creeper that doesn't die when it explodes.  
+Spawns in Overworld
 
 ### Peace Creeper
 It's a tamable small Creeper.  
