@@ -25,3 +25,4 @@ Observer block from 1.11+
 
 ### Weather Cycle Gamerule
 Gamerule from 1.11+
+/gamerule doWeatherCycle [true | false]
