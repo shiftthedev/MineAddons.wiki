@@ -13,7 +13,7 @@ A Creeper that spawns in The End and has the ability to teleport to players in r
 When he blows up there is a chance of an Endermite to spawn in his place.
 
 ### Brainless Shulker
-A version of Shulker that don't attacks.  
+A version of Shulker that don't attack.  
 Spawned using a Brainless Shulker Egg.    
 Great to be used as decoration.
 
