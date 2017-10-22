@@ -24,5 +24,5 @@ Observer block from 1.11+
 ![](http://i66.tinypic.com/bevbrc.png)
 
 ### Weather Cycle Gamerule
-Gamerule from 1.11+
+Gamerule from 1.11+  
 /gamerule doWeatherCycle [true | false]
