@@ -22,5 +22,7 @@
 - Added Coloroble Torch
 - Added Ender Carp
 - Added Ancient Carp
+- Added Ancient Essence
 - Added Brainless Shulker
+- Added Brainless Shulker Egg
 - Added Void Creeper
