@@ -40,6 +40,7 @@ Spawns in Overworld
 It's a tamable small Creeper.  
 Created by throwing a True Creeper into Sacred Water.  
 It can be tamed with Gunpowder.
+(PS: can't be capture in a soul vial / safari net)
 
 ### Super Name Tag
 A name tag that sets the entity name an makes it always visible.  
