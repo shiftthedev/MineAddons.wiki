@@ -10,3 +10,5 @@ Blaze <-> Bat
 Zombie Horse <-> Horse  
 Killer Rabbit <-> Rabbit  
 PigZombie <-> Zombie  
+
+True Creeper <-> Peace Creaper
