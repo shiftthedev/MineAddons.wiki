@@ -18,6 +18,7 @@
 * [Peace Creeper](https://github.com/iamshift/MineAddons/wiki/Custom#peace-creeper)
 * [Super Name Tag](https://github.com/iamshift/MineAddons/wiki/Custom#super-name-tag)
 * [Colorable Torch](https://github.com/iamshift/MineAddons/wiki/Custom#colorable-torch)
+* [TimeSkip Clock](https://github.com/iamshift/MineAddons/wiki/Custom#timeskip-clock)
 
 **End Expansion**
 * [Ender Carp](https://github.com/iamshift/MineAddons/wiki/End-Expansion#ender-carp)
