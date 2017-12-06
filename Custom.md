@@ -5,7 +5,7 @@ All oredict leaves and saplings should work.
 
 ### Lava Sponge
 Similar to vanilla sponge but used to remove lava instead.  
-![](http://i65.tinypic.com/71tg29.png)
+![](http://i65.tinypic.com/71tg29.png)  
 To clear a wet Lava Sponge just throw it into a Water source.
 
 ### Rainbow in a Bottle
